@@ -12,7 +12,7 @@ measure them where they land, not where they left.
 Reports, per feed: throughput, coverage of the union of all shreds seen,
 first-arrival win rate, and arrival delta percentiles against a baseline.
 
-MIT licensed. https://github.com/nolimitnodes/shredbench
+MIT licensed. https://github.com/no-limit-nodes/Shred_Bench
 """
 
 import argparse
